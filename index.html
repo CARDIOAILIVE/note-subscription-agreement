@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardio AI - Subscription Agreement</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            line-height: 1.8;
+            color: #333;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 60px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 3px solid #2C5AA0;
+        }
+        
+        .header h1 {
+            color: #2C5AA0;
+            font-size: 2em;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        
+        .header .company {
+            color: #5CB8E6;
+            font-size: 1.8em;
+            font-weight: 700;
+            margin: 10px 0;
+        }
+        
+        .header .subtitle {
+            color: #666;
+            font-size: 1.2em;
+            margin: 5px 0;
+        }
+        
+        .warning-box {
+            background: #FFF9C4;
+            border: 3px solid #FFA000;
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 8px;
+        }
+        
+        .warning-box p {
+            color: #E65100;
+            font-weight: 700;
+            font-size: 1.05em;
+            line-height: 1.7;
+        }
+        
+        .recitals {
+            margin: 30px 0;
+            padding: 20px;
+            background: #f8f9fa;
+            border-left: 4px solid #2C5AA0;
+        }
+        
+        h2 {
+            color: #2C5AA0;
+            font-size: 1.4em;
+            margin: 30px 0 15px 0;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+        
+        h3 {
+            color: #2C5AA0;
+            font-size: 1.2em;
+            margin: 25px 0 12px 0;
+            font-weight: 700;
+        }
+        
+        h4 {
+            color: #333;
+            font-size: 1.1em;
+            margin: 20px 0 10px 0;
+            font-weight: 700;
+            text-decoration: underline;
+        }
+        
+        p {
+            margin: 15px 0;
+            text-align: justify;
+        }
+        
+        .section {
+            margin: 30px 0;
+        }
+        
+        .subsection {
+            margin: 20px 0 20px 30px;
+        }
+        
+        .legend {
+            background: #FFEBEE;
+            border-left: 4px solid #E74C3C;
+            padding: 20px;
+            margin: 15px 0 15px 30px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.95em;
+        }
+        
+        .signature-section {
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #ddd;
+        }
+        
+        .signature-block {
+            margin: 40px 0;
+            padding: 25px;
+            border: 2px solid #2C5AA0;
+            border-radius: 8px;
+        }
+        
+        .signature-line {
+            margin: 20px 0;
+            padding-top: 40px;
+            border-top: 2px solid #333;
+        }
+        
+        .signature-label {
+            font-weight: 700;
+            color: #2C5AA0;
+            margin-bottom: 5px;
+        }
+        
+        .checkbox-section {
+            background: #E8F5E9;
+            border: 2px solid #4CAF50;
+            padding: 25px;
+            margin: 25px 0;
+            border-radius: 8px;
+        }
+        
+        .checkbox-item {
+            margin: 15px 0;
+            padding-left: 30px;
+            position: relative;
+        }
+        
+        .checkbox-item:before {
+            content: "☐";
+            position: absolute;
+            left: 0;
+            font-size: 1.5em;
+            color: #4CAF50;
+        }
+        
+        .footer {
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #ddd;
+            text-align: center;
+            color: #666;
+            font-size: 0.9em;
+        }
+        
+        .print-button {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #2C5AA0;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 30px;
+            font-size: 1em;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+        
+        .print-button:hover {
+            background: #1a3d6b;
+            transform: translateY(-3px);
+        }
+        
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            
+            .container {
+                box-shadow: none;
+                padding: 20px;
+            }
+            
+            .print-button {
+                display: none;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 20px;
+            }
+            
+            .header h1 {
+                font-size: 1.6em;
+            }
+            
+            .header .company {
+                font-size: 1.4em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>SUBSCRIPTION AGREEMENT</h1>
+            <div class="company">CARDIO AI</div>
+            <div class="subtitle">Convertible Promissory Notes</div>
+            <div class="subtitle">Up to $3,000,000</div>
+        </div>
+        
+        <!-- Warning Box -->
+        <div class="warning-box">
+            <p>IMPORTANT: This is a template document that MUST be reviewed and customized by a qualified securities attorney before use. Do not use this document without legal counsel.</p>
+        </div>
+        
+        <!-- Agreement Intro -->
+        <p><strong>THIS SUBSCRIPTION AGREEMENT</strong> (this "Agreement") is entered into as of _____________, 202__ (the "Effective Date"), by and between <strong>Cardio AI</strong>, a Delaware corporation (the "Company"), and the undersigned investor (the "Investor").</p>
+        
+        <!-- Recitals -->
+        <div class="recitals">
+            <h2>RECITALS</h2>
+            
+            <p><strong>WHEREAS</strong>, the Company desires to issue and sell convertible promissory notes (the "Notes") in an aggregate principal amount of up to Three Million Dollars ($3,000,000) on the terms and conditions set forth in the form of Convertible Promissory Note attached hereto as Exhibit A (the "Note"); and</p>
+            
+            <p><strong>WHEREAS</strong>, the Investor desires to purchase from the Company a Note in the principal amount set forth on the signature page hereto.</p>
+            
+            <p><strong>NOW, THEREFORE</strong>, in consideration of the mutual covenants and agreements hereinafter set forth and for other good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged, the parties agree as follows:</p>
+        </div>
+        
+        <!-- Article 1 -->
+        <div class="section">
+            <h2>ARTICLE 1<br>SUBSCRIPTION</h2>
+            
+            <h4>Section 1.1 Subscription.</h4>
+            <p>Subject to the terms and conditions hereof, the Investor hereby irrevocably subscribes for and agrees to purchase from the Company, and the Company agrees to issue and sell to the Investor, a Note in the principal amount set forth on the signature page hereto (the "Purchase Price"), on the terms and subject to the conditions set forth in the Note and this Agreement.</p>
+            
+            <h4>Section 1.2 Closing.</h4>
+            <p>The purchase and sale of the Note (the "Closing") shall take place at such time and location as the Company shall designate, or at such other time and place as the Company and the Investor mutually agree upon orally or in writing. At the Closing, the Company will deliver to the Investor the Note, duly executed by the Company, against payment of the Purchase Price by wire transfer of immediately available funds to an account designated by the Company.</p>
+            
+            <h4>Section 1.3 Binding Agreement.</h4>
+            <p>This Agreement shall be binding upon the Investor upon execution and delivery to the Company. The Company may accept or reject this subscription in whole or in part, for any reason or for no reason, at any time within thirty (30) days after receipt of this Agreement. This Agreement shall become effective and binding upon the Company and the Investor only upon the Company's acceptance hereof, which acceptance may be evidenced by the Company's execution of the signature page attached hereto.</p>
+        </div>
+        
+        <!-- Article 2 -->
+        <div class="section">
+            <h2>ARTICLE 2<br>INVESTOR REPRESENTATIONS AND WARRANTIES</h2>
+            
+            <p>The Investor hereby represents and warrants to the Company that:</p>
+            
+            <h4>Section 2.1 Authorization.</h4>
+            <p>The Investor has full legal capacity, power and authority to execute and deliver this Agreement and to perform its obligations hereunder. This Agreement constitutes a valid and binding obligation of the Investor, enforceable in accordance with its terms, except as limited by applicable bankruptcy, insolvency, reorganization, moratorium and other laws of general application affecting enforcement of creditors' rights generally.</p>
+            
+            <h4>Section 2.2 Investment Experience.</h4>
+            <p>The Investor has substantial experience in evaluating and investing in private placement transactions of securities in companies similar to the Company and acknowledges that the Investor can bear the economic risk of its investment in the Note and has such knowledge and experience in financial and business matters that the Investor is capable of evaluating the merits and risks of this investment in the Note.</p>
+            
+            <h4>Section 2.3 Accredited Investor Status.</h4>
+            <p>The Investor is an "accredited investor" as such term is defined in Rule 501 of Regulation D promulgated under the Securities Act of 1933, as amended (the "Securities Act"). The Investor has completed, executed and delivered to the Company an Investor Questionnaire in the form provided by the Company.</p>
+            
+            <h4>Section 2.4 Investment Intent.</h4>
+            <p>The Investor is acquiring the Note for its own account for investment only, and not with a view towards its distribution or resale in violation of the Securities Act or applicable state securities laws.</p>
+            
+            <h4>Section 2.5 Reliance on Exemptions.</h4>
+            <p>The Investor understands that the Note is being offered and sold to it in reliance upon specific exemptions from the registration requirements of United States federal and state securities laws and that the Company is relying upon the truth and accuracy of, and the Investor's compliance with, the representations, warranties, agreements, acknowledgments and understandings of the Investor set forth herein in order to determine the availability of such exemptions and the eligibility of the Investor to acquire the Note.</p>
+            
+            <h4>Section 2.6 Information.</h4>
+            <p>The Investor has received and reviewed all information that the Investor considers necessary or appropriate to make an informed investment decision with respect to the Note. The Investor further has had an opportunity to ask questions and receive answers from the Company regarding the terms and conditions of the offering of the Note and the business, properties, prospects and financial condition of the Company.</p>
+            
+            <h4>Section 2.7 Restricted Securities.</h4>
+            <p>The Investor understands that the Note it is purchasing is characterized as "restricted securities" under the federal securities laws inasmuch as it is being acquired from the Company in a transaction not involving a public offering and that under such laws and applicable regulations such securities may be resold without registration under the Securities Act only in certain limited circumstances. In this connection, the Investor represents that it is familiar with SEC Rule 144, as presently in effect, and understands the resale limitations imposed thereby and by the Securities Act.</p>
+            
+            <h4>Section 2.8 Legends.</h4>
+            <p>The Investor understands that the Note and any securities issued upon conversion of the Note may bear one or all of the following legends:</p>
+            
+            <div class="legend">
+                (a) "THE SECURITIES REPRESENTED HEREBY HAVE NOT BEEN REGISTERED UNDER THE SECURITIES ACT OF 1933, AS AMENDED (THE 'ACT'), OR UNDER THE SECURITIES LAWS OF CERTAIN STATES. THESE SECURITIES MAY NOT BE OFFERED, SOLD OR OTHERWISE TRANSFERRED, PLEDGED OR HYPOTHECATED EXCEPT AS PERMITTED IN THIS CONVERTIBLE PROMISSORY NOTE AND UNDER THE ACT AND APPLICABLE STATE SECURITIES LAWS PURSUANT TO AN EFFECTIVE REGISTRATION STATEMENT OR AN EXEMPTION THEREFROM."
+            </div>
+            
+            <div class="legend">
+                (b) Any legend required by the securities laws of any state to the extent such laws are applicable to the securities represented by the certificate, instrument, or book entry so legended.
+            </div>
+            
+            <h4>Section 2.9 No General Solicitation.</h4>
+            <p>Neither the Investor, nor any of its officers, directors, employees, agents, stockholders or partners has either directly or indirectly, including through a broker or finder solicited offers for, or offered or sold, the Note by means of any form of general solicitation or general advertising.</p>
+            
+            <h4>Section 2.10 Risks.</h4>
+            <p>The Investor understands that an investment in the Company involves substantial risks. The Investor has carefully considered and reviewed all of the risk factors relating to the investment in the Company and understands such risks.</p>
+            
+            <h4>Section 2.11 No Government Recommendation.</h4>
+            <p>The Investor understands that no United States federal or state agency or any other government or governmental agency has passed upon or made any recommendation or endorsement of the Company or the purchase of the Note.</p>
+            
+            <h4>Section 2.12 Residence.</h4>
+            <p>The Investor's principal place of residence (if an individual) or principal place of business (if a corporation, partnership or other entity) is as set forth on the signature page hereto.</p>
+            
+            <h4>Section 2.13 Brokers and Finders.</h4>
+            <p>The Investor has not engaged any brokers, finders or agents, and the Company has not and will not incur, directly or indirectly, as a result of any action taken by the Investor, any liability for brokerage or finders' fees or agents' commissions or any similar charges in connection with this Agreement.</p>
+        </div>
+        
+        <!-- Article 3 -->
+        <div class="section">
+            <h2>ARTICLE 3<br>ACCREDITED INVESTOR CERTIFICATION</h2>
+            
+            <p>The Investor hereby certifies that it qualifies as an "accredited investor" as defined in Rule 501 of Regulation D promulgated under the Securities Act by virtue of satisfying one or more of the following categories (please check all that apply):</p>
+            
+            <div class="checkbox-section">
+                <div class="checkbox-item">
+                    <strong>Individual with Income:</strong> A natural person whose individual income was in excess of $200,000 in each of the two most recent years, or whose joint income with their spouse was in excess of $300,000 in each of those years, and who has a reasonable expectation of reaching the same income level in the current year.
+                </div>
+                
+                <div class="checkbox-item">
+                    <strong>Individual Net Worth:</strong> A natural person whose individual net worth, or joint net worth with their spouse, exceeds $1,000,000 (excluding the value of the person's primary residence).
+                </div>
+                
+                <div class="checkbox-item">
+                    <strong>Licensed Professional:</strong> A natural person holding in good standing one or more professional certifications or designations or credentials from an accredited educational institution that the SEC has designated as qualifying an individual for accredited investor status (currently includes Series 7, Series 65, and Series 82 license holders).
+                </div>
+                
+                <div class="checkbox-item">
+                    <strong>Entity with Assets:</strong> A corporation, partnership, limited liability company, business trust, or organization described in Section 501(c)(3) of the Internal Revenue Code with total assets in excess of $5,000,000 that was not formed for the specific purpose of acquiring the securities offered.
+                </div>
+                
+                <div class="checkbox-item">
+                    <strong>Entity Owned by Accredited Investors:</strong> A trust, corporation, partnership, or limited liability company in which all of the equity owners are accredited investors.
+                </div>
+                
+                <div class="checkbox-item">
+                    <strong>Trust:</strong> A trust, with total assets in excess of $5,000,000, not formed for the specific purpose of acquiring the securities offered, whose purchase is directed by a sophisticated person as described in Rule 506(b)(2)(ii) of Regulation D.
+                </div>
+                
+                <div class="checkbox-item">
+                    <strong>Bank or Savings and Loan:</strong> A bank, savings and loan association, or other institution as defined in Section 3(a)(2) of the Securities Act.
+                </div>
+                
+                <div class="checkbox-item">
+                    <strong>Other:</strong> (Please specify): _______________________________
+                </div>
+            </div>
+        </div>
+        
+        <!-- Article 4 -->
+        <div class="section">
+            <h2>ARTICLE 4<br>MISCELLANEOUS</h2>
+            
+            <h4>Section 4.1 Survival.</h4>
+            <p>The representations, warranties, covenants and agreements made herein shall survive the execution and delivery of this Agreement and the purchase and sale of the Note hereunder.</p>
+            
+            <h4>Section 4.2 Governing Law.</h4>
+            <p>This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware, without giving effect to any choice of law or conflict of law rules or provisions that would cause the application of the laws of any jurisdiction other than the State of Delaware.</p>
+            
+            <h4>Section 4.3 Successors and Assigns.</h4>
+            <p>Except as otherwise expressly provided herein, the provisions hereof shall inure to the benefit of, and be binding upon, the successors, assigns, heirs, executors and administrators of the parties hereto.</p>
+            
+            <h4>Section 4.4 Entire Agreement.</h4>
+            <p>This Agreement, together with the Note and the other documents and instruments referred to herein or delivered pursuant hereto, constitutes the entire agreement and understanding of the parties with respect to the subject matter of this Agreement, and supersedes all prior and contemporaneous agreements or understandings, inducements or conditions, express or implied, written or oral, between the parties with respect hereto.</p>
+            
+            <h4>Section 4.5 Severability.</h4>
+            <p>In the event that any provision of this Agreement becomes or is declared by a court of competent jurisdiction to be illegal, unenforceable or void, this Agreement shall continue in full force and effect without said provision; provided that no such severability shall be effective if it materially changes the economic benefit of this Agreement to any party.</p>
+            
+            <h4>Section 4.6 Amendment and Waiver.</h4>
+            <p>This Agreement may be amended, and the observance of any term of this Agreement may be waived, only by a writing signed by the Company and the Investor.</p>
+            
+            <h4>Section 4.7 Counterparts; Facsimile.</h4>
+            <p>This Agreement may be executed in one or more counterparts, each of which shall be deemed an original and all of which together shall constitute one and the same instrument. Facsimile or electronic copies of executed signature pages shall be deemed binding originals.</p>
+        </div>
+        
+        <!-- Signature Section -->
+        <div class="signature-section">
+            <h2>SIGNATURE PAGE</h2>
+            
+            <p style="text-align: center; margin: 30px 0;"><strong>IN WITNESS WHEREOF</strong>, the parties have executed this Subscription Agreement as of the date first written above.</p>
+            
+            <!-- Investor Signature Block -->
+            <div class="signature-block">
+                <h3 style="color: #2C5AA0; text-align: center; margin-bottom: 30px;">INVESTOR</h3>
+                
+                <div class="signature-line">
+                    <div class="signature-label">Signature:</div>
+                </div>
+                
+                <div class="signature-line" style="border: none; padding-top: 10px;">
+                    <div class="signature-label">Print Name:</div>
+                </div>
+                
+                <div class="signature-line" style="border: none; padding-top: 10px;">
+                    <div class="signature-label">Title (if applicable):</div>
+                </div>
+                
+                <div class="signature-line" style="border: none; padding-top: 10px;">
+                    <div class="signature-label">Date:</div>
+                </div>
+                
+                <div class="signature-line" style="border: none; padding-top: 10px;">
+                    <div class="signature-label">Address:</div>
+                    <div style="margin-top: 10px;">____________________________________</div>
+                    <div style="margin-top: 10px;">____________________________________</div>
+                    <div style="margin-top: 10px;">____________________________________</div>
+                </div>
+                
+                <div class="signature-line" style="border: none; padding-top: 10px;">
+                    <div class="signature-label">Email:</div>
+                </div>
+                
+                <div class="signature-line" style="border: none; padding-top: 10px;">
+                    <div class="signature-label">Phone:</div>
+                </div>
+                
+                <div style="background: #E8F5E9; padding: 20px; margin-top: 30px; border-radius: 5px;">
+                    <div class="signature-label" style="color: #1B5E20; font-size: 1.2em;">PURCHASE PRICE: $__________________</div>
+                </div>
+            </div>
+            
+            <!-- Company Acceptance Block -->
+            <div class="signature-block">
+                <h3 style="color: #2C5AA0; text-align: center; margin-bottom: 30px;">COMPANY ACCEPTANCE</h3>
+                
+                <p style="text-align: center; font-style: italic; margin-bottom: 30px;">The Company hereby accepts the foregoing subscription as of the date set forth below.</p>
+                
+                <div style="text-align: center; margin: 30px 0;">
+                    <strong style="color: #2C5AA0; font-size: 1.3em;">CARDIO AI</strong>
+                </div>
+                
+                <div class="signature-line">
+                    <div class="signature-label">Signature:</div>
+                </div>
+                
+                <div class="signature-line" style="border: none; padding-top: 10px;">
+                    <div class="signature-label">Name: Everlyn Ndirangu</div>
+                </div>
+                
+                <div class="signature-line" style="border: none; padding-top: 10px;">
+                    <div class="signature-label">Title: Chief Financial Officer</div>
+                </div>
+                
+                <div class="signature-line" style="border: none; padding-top: 10px;">
+                    <div class="signature-label">Date:</div>
+                </div>
+            </div>
+            
+            <!-- Exhibit Placeholder -->
+            <div style="background: #f8f9fa; padding: 30px; margin-top: 50px; border: 2px dashed #2C5AA0; border-radius: 8px; text-align: center;">
+                <h3 style="color: #2C5AA0; margin-bottom: 15px;">EXHIBIT A</h3>
+                <p style="font-style: italic; color: #666;">
+                    [Form of Convertible Promissory Note to be attached]
+                </p>
+                <p style="margin-top: 15px; color: #666; font-size: 0.95em;">
+                    The Convertible Promissory Note setting forth the complete terms of the Note, including principal amount, interest rate (6%), maturity date (24 months), conversion discount (10%), valuation cap ($15M), and all other material terms shall be attached as Exhibit A.
+                </p>
+            </div>
+        </div>
+        
+        <!-- Footer -->
+        <div class="footer">
+            <p><strong>Cardio AI - Subscription Agreement</strong></p>
+            <p>Convertible Promissory Note Offering | Up to $3,000,000</p>
+            <p style="margin-top: 20px; font-size: 0.85em; color: #999;">
+                CONFIDENTIAL - FOR ACCREDITED INVESTORS ONLY
+            </p>
+            <p style="margin-top: 10px; color: #E74C3C; font-weight: 600;">
+                This document must be reviewed and approved by legal counsel before use
+            </p>
+        </div>
+    </div>
+    
+    <!-- Print Button -->
+    <button class="print-button" onclick="window.print()">🖨️ Print / Save PDF</button>
+    
+</body>
+</html>
